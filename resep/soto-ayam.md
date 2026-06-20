@@ -11,7 +11,7 @@ Soto ayam bening dengan bumbu kunyit yang segar. Hidangan berkuah yang pas untuk
 - 2 batang serai, memarkan
 - 3 lembar daun jeruk
 - 2 lembar daun salam
-- 2 sdm garam
+- 2 sdt garam
 - 1 sdt gula pasir
 - 3 sdm minyak untuk menumis
 
