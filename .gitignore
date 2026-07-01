@@ -1,0 +1,10 @@
+# Berkas sistem operasi
+.DS_Store
+Thumbs.db
+
+# Berkas editor
+.vscode/
+
+# Berkas sementara
+*.log
+*.tmp
